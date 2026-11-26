@@ -1,0 +1,2731 @@
+{
+ "characters": {
+  "araci": {
+   "frame": [
+    208,
+    208
+   ],
+   "anchor": [
+    104,
+    153
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "araci/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "araci/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 8,
+     "fps": 11,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "araci/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 13,
+     "fps": 18,
+     "loop": false
+    },
+    "cast": {
+     "sheet": "araci/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 17,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "ubirajara": {
+   "frame": [
+    208,
+    208
+   ],
+   "anchor": [
+    104,
+    154
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ubirajara/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ubirajara/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 8,
+     "fps": 10,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "ubirajara/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 13,
+     "fps": 20,
+     "loop": false
+    },
+    "cast": {
+     "sheet": "ubirajara/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 17,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "jaci": {
+   "frame": [
+    208,
+    208
+   ],
+   "anchor": [
+    104,
+    150
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "jaci/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "jaci/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 8,
+     "fps": 11,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "jaci/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 13,
+     "fps": 18,
+     "loop": false
+    },
+    "cast": {
+     "sheet": "jaci/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 17,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "sagui": {
+   "frame": [
+    112,
+    112
+   ],
+   "anchor": [
+    56,
+    94
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sagui/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sagui/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sagui/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "perereca": {
+   "frame": [
+    104,
+    104
+   ],
+   "anchor": [
+    52,
+    84
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "perereca/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "perereca/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": true
+    },
+    "death": {
+     "sheet": "perereca/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "coruja": {
+   "frame": [
+    168,
+    168
+   ],
+   "anchor": [
+    84,
+    134
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "coruja/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "coruja/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": true
+    },
+    "death": {
+     "sheet": "coruja/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "coruja/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "ferrugineo": {
+   "frame": [
+    116,
+    116
+   ],
+   "anchor": [
+    58,
+    97
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ferrugineo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ferrugineo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 27,
+     "loop": true
+    },
+    "death": {
+     "sheet": "ferrugineo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "mordalume": {
+   "frame": [
+    128,
+    128
+   ],
+   "anchor": [
+    64,
+    95
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "mordalume/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "mordalume/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "mordalume/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "filho_lodo": {
+   "frame": [
+    140,
+    140
+   ],
+   "anchor": [
+    70,
+    116
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "filho_lodo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "filho_lodo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 14,
+     "loop": true
+    },
+    "death": {
+     "sheet": "filho_lodo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 6,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "vespa_vidro": {
+   "frame": [
+    132,
+    132
+   ],
+   "anchor": [
+    66,
+    107
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "vespa_vidro/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "vespa_vidro/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 27,
+     "loop": true
+    },
+    "death": {
+     "sheet": "vespa_vidro/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "vespa_vidro/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "carapaca_rubra": {
+   "frame": [
+    168,
+    168
+   ],
+   "anchor": [
+    84,
+    134
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "carapaca_rubra/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "carapaca_rubra/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 15,
+     "loop": true
+    },
+    "death": {
+     "sheet": "carapaca_rubra/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "carapaca_rubra/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "sapo_fenda": {
+   "frame": [
+    152,
+    152
+   ],
+   "anchor": [
+    76,
+    119
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sapo_fenda/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sapo_fenda/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 19,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sapo_fenda/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "sussurrante": {
+   "frame": [
+    112,
+    112
+   ],
+   "anchor": [
+    56,
+    90
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sussurrante/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sussurrante/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 17,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sussurrante/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "sussurrante/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "guardiao_coral": {
+   "frame": [
+    208,
+    208
+   ],
+   "anchor": [
+    104,
+    160
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "guardiao_coral/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "guardiao_coral/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 14,
+     "loop": true
+    },
+    "death": {
+     "sheet": "guardiao_coral/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "guardiao_coral/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "sacerdotisa_vidro": {
+   "frame": [
+    176,
+    176
+   ],
+   "anchor": [
+    88,
+    138
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sacerdotisa_vidro/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sacerdotisa_vidro/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 15,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sacerdotisa_vidro/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "sacerdotisa_vidro/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "sagui_fogo": {
+   "frame": [
+    132,
+    132
+   ],
+   "anchor": [
+    66,
+    109
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sagui_fogo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sagui_fogo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sagui_fogo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "curupira": {
+   "frame": [
+    256,
+    256
+   ],
+   "anchor": [
+    128,
+    200
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "curupira/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "curupira/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 22,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "curupira/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": false
+    },
+    "cast": {
+     "sheet": "curupira/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 24,
+     "fps": 20,
+     "loop": false
+    },
+    "death": {
+     "sheet": "curupira/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 16,
+     "fps": 11,
+     "loop": false
+    }
+   }
+  },
+  "bugio": {
+   "frame": [
+    232,
+    232
+   ],
+   "anchor": [
+    116,
+    176
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "bugio/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "bugio/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 13,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "bugio/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 16,
+     "fps": 18,
+     "loop": false
+    },
+    "throw": {
+     "sheet": "bugio/throw.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 16,
+     "fps": 18,
+     "loop": false
+    },
+    "death": {
+     "sheet": "bugio/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 16,
+     "fps": 11,
+     "loop": false
+    }
+   }
+  },
+  "araci96": {
+   "frame": [
+    144,
+    144
+   ],
+   "anchor": [
+    72,
+    118
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "araci96/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "araci96/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 14,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "araci96/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 20,
+     "loop": false,
+     "dirFrames": {
+      "south": 10,
+      "south-east": 13,
+      "east": 13,
+      "north-east": 14,
+      "north": 8,
+      "north-west": 15,
+      "west": 10,
+      "south-west": 13
+     },
+     "dirRelease": {
+      "south": 6,
+      "south-east": 8,
+      "east": 9,
+      "north-east": 9,
+      "north": 5,
+      "north-west": 11,
+      "west": 6,
+      "south-west": 8
+     },
+     "release": 12
+    },
+    "walkattack": {
+     "sheet": "araci96/walkattack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": false,
+     "dirRelease": {
+      "south": 12,
+      "south-east": 11,
+      "east": 11,
+      "north-east": 12,
+      "north": 8,
+      "north-west": 11,
+      "west": 12,
+      "south-west": 11
+     },
+     "release": 12
+    },
+    "cast": {
+     "sheet": "araci96/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 24,
+     "fps": 20,
+     "loop": false
+    },
+    "hurt": {
+     "sheet": "araci96/hurt.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 6,
+     "fps": 20,
+     "loop": false
+    },
+    "death": {
+     "sheet": "araci96/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 7,
+     "fps": 11,
+     "loop": false
+    }
+   }
+  },
+  "ubirajara96": {
+   "frame": [
+    176,
+    176
+   ],
+   "anchor": [
+    88,
+    142
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ubirajara96/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ubirajara96/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 13,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "ubirajara96/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 22,
+     "loop": false,
+     "dirFrames": {
+      "south": 16,
+      "south-east": 16,
+      "east": 16,
+      "north-east": 16,
+      "north": 8,
+      "north-west": 16,
+      "west": 16,
+      "south-west": 16
+     },
+     "dirRelease": {
+      "south": 6,
+      "south-east": 7,
+      "east": 5,
+      "north-east": 9,
+      "north": 0,
+      "north-west": 9,
+      "west": 9,
+      "south-west": 7
+     },
+     "release": 6
+    },
+    "walkattack": {
+     "sheet": "ubirajara96/walkattack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 22,
+     "loop": false,
+     "dirFrames": {
+      "south": 16,
+      "south-east": 16,
+      "east": 16,
+      "north-east": 16,
+      "north": 8,
+      "north-west": 16,
+      "west": 16,
+      "south-west": 16
+     },
+     "dirRelease": {
+      "south": 6,
+      "south-east": 6,
+      "east": 6,
+      "north-east": 9,
+      "north": 0,
+      "north-west": 9,
+      "west": 9,
+      "south-west": 9
+     },
+     "release": 6
+    },
+    "cast": {
+     "sheet": "ubirajara96/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 24,
+     "fps": 20,
+     "loop": false
+    },
+    "hurt": {
+     "sheet": "ubirajara96/hurt.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 6,
+     "fps": 20,
+     "loop": false
+    },
+    "death": {
+     "sheet": "ubirajara96/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 7,
+     "fps": 11,
+     "loop": false
+    }
+   }
+  },
+  "jaci96": {
+   "frame": [
+    144,
+    144
+   ],
+   "anchor": [
+    72,
+    118
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "jaci96/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 4,
+     "fps": 6,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "jaci96/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 15,
+     "fps": 14,
+     "loop": true
+    },
+    "attack": {
+     "sheet": "jaci96/attack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": false,
+     "dirFrames": {
+      "south": 16,
+      "south-east": 16,
+      "east": 16,
+      "north-east": 16,
+      "north": 6,
+      "north-west": 16,
+      "west": 16,
+      "south-west": 16
+     },
+     "dirRelease": {
+      "south": 9,
+      "south-east": 9,
+      "east": 9,
+      "north-east": 10,
+      "north": 0,
+      "north-west": 10,
+      "west": 10,
+      "south-west": 8
+     },
+     "release": 9
+    },
+    "walkattack": {
+     "sheet": "jaci96/walkattack.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 20,
+     "loop": false,
+     "dirRelease": {
+      "south": 13,
+      "south-east": 7,
+      "east": 6,
+      "north-east": 4,
+      "north": 9,
+      "north-west": 9,
+      "west": 12,
+      "south-west": 7
+     },
+     "release": 9
+    },
+    "cast": {
+     "sheet": "jaci96/cast.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 24,
+     "fps": 20,
+     "loop": false
+    },
+    "hurt": {
+     "sheet": "jaci96/hurt.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 6,
+     "fps": 20,
+     "loop": false
+    },
+    "death": {
+     "sheet": "jaci96/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 7,
+     "fps": 11,
+     "loop": false
+    }
+   }
+  }
+ },
+ "images": {
+  "arrow_normal": {
+   "file": "img/arrow_normal.png",
+   "w": 96,
+   "h": 40,
+   "frames": 6
+  },
+  "arrow_special": {
+   "file": "img/arrow_special.png",
+   "w": 96,
+   "h": 40,
+   "frames": 6
+  },
+  "hit_star": {
+   "file": "img/hit_star.png",
+   "w": 74,
+   "h": 70,
+   "frames": 2
+  },
+  "prop_ipe": {
+   "file": "img/prop_ipe.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    192
+   ]
+  },
+  "prop_arvore": {
+   "file": "img/prop_arvore.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    204
+   ]
+  },
+  "prop_arvore2": {
+   "file": "img/prop_arvore2.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    192
+   ]
+  },
+  "prop_samambaia": {
+   "file": "img/prop_samambaia.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    81
+   ]
+  },
+  "prop_bromelia": {
+   "file": "img/prop_bromelia.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    78
+   ]
+  },
+  "prop_cogumelo": {
+   "file": "img/prop_cogumelo.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    85
+   ]
+  },
+  "prop_pedra_grande": {
+   "file": "img/prop_pedra_grande.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    95
+   ]
+  },
+  "prop_urna": {
+   "file": "img/prop_urna.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    85
+   ]
+  },
+  "prop_lamparina": {
+   "file": "img/prop_lamparina.png",
+   "w": 100,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    50,
+    104
+   ]
+  },
+  "prop_tronco": {
+   "file": "img/prop_tronco.png",
+   "w": 160,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    80,
+    87
+   ]
+  },
+  "anchor_dormant": {
+   "file": "img/anchor_dormant.png",
+   "w": 200,
+   "h": 200,
+   "frames": 1,
+   "anchor": [
+    100,
+    179
+   ]
+  },
+  "anchor_awakening": {
+   "file": "img/anchor_awakening.png",
+   "w": 200,
+   "h": 200,
+   "frames": 1,
+   "anchor": [
+    100,
+    179
+   ]
+  },
+  "anchor_rite": {
+   "file": "img/anchor_rite.png",
+   "w": 200,
+   "h": 200,
+   "frames": 1,
+   "anchor": [
+    100,
+    179
+   ]
+  },
+  "anchor_lit": {
+   "file": "img/anchor_lit.png",
+   "w": 200,
+   "h": 200,
+   "frames": 1,
+   "anchor": [
+    100,
+    179
+   ]
+  },
+  "prop_pedra_runa": {
+   "file": "img/prop_pedra_runa.png",
+   "w": 100,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    50,
+    99
+   ]
+  },
+  "chest": {
+   "file": "img/chest.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    76
+   ]
+  },
+  "rift": {
+   "file": "img/rift.png",
+   "w": 160,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    80,
+    90
+   ]
+  },
+  "icon_flecha_runica": {
+   "file": "img/icon_flecha_runica.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    58
+   ]
+  },
+  "icon_coroa_brasas": {
+   "file": "img/icon_coroa_brasas.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "icon_lanca_ipe": {
+   "file": "img/icon_lanca_ipe.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_muralha_raizes": {
+   "file": "img/icon_muralha_raizes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_orbes_lunares": {
+   "file": "img/icon_orbes_lunares.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "icon_halo_mares": {
+   "file": "img/icon_halo_mares.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_lanca_solar": {
+   "file": "img/icon_lanca_solar.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "icon_corrente_tempestade": {
+   "file": "img/icon_corrente_tempestade.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_lotus_cristal": {
+   "file": "img/icon_lotus_cristal.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "icon_vento_cinereo": {
+   "file": "img/icon_vento_cinereo.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_pena_runica": {
+   "file": "img/icon_pena_runica.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_tendao_bronze": {
+   "file": "img/icon_tendao_bronze.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_olho_ambar": {
+   "file": "img/icon_olho_ambar.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_botas_veu": {
+   "file": "img/icon_botas_veu.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    42
+   ]
+  },
+  "icon_coracao_brasa": {
+   "file": "img/icon_coracao_brasa.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    47
+   ]
+  },
+  "icon_sangue_igneo": {
+   "file": "img/icon_sangue_igneo.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_ima_cinzas": {
+   "file": "img/icon_ima_cinzas.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "icon_couraca_casca": {
+   "file": "img/icon_couraca_casca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_folego_preceito": {
+   "file": "img/icon_folego_preceito.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "icon_aljava_dupla": {
+   "file": "img/icon_aljava_dupla.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_assinatura_dupla": {
+   "file": "img/icon_assinatura_dupla.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "icon_chuva_preceito": {
+   "file": "img/icon_chuva_preceito.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_coracao_sol": {
+   "file": "img/icon_coracao_sol.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "icon_tornado": {
+   "file": "img/icon_tornado.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "icon_alvorada": {
+   "file": "img/icon_alvorada.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_estilhaco": {
+   "file": "img/icon_estilhaco.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "icon_bosque": {
+   "file": "img/icon_bosque.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "icon_lanca_trovao": {
+   "file": "img/icon_lanca_trovao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_redemoinho": {
+   "file": "img/icon_redemoinho.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_lua_eletrica": {
+   "file": "img/icon_lua_eletrica.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_cura": {
+   "file": "img/icon_cura.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_cinzas": {
+   "file": "img/icon_cinzas.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "icon_broto_cura": {
+   "file": "img/icon_broto_cura.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_broto_raiz": {
+   "file": "img/icon_broto_raiz.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_broto_flor": {
+   "file": "img/icon_broto_flor.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_broto_semente": {
+   "file": "img/icon_broto_semente.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_broto_casca": {
+   "file": "img/icon_broto_casca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_broto_lendaria": {
+   "file": "img/icon_broto_lendaria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_verao_queima": {
+   "file": "img/icon_verao_queima.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_verao_explosao": {
+   "file": "img/icon_verao_explosao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_verao_rastro": {
+   "file": "img/icon_verao_rastro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "icon_verao_calor": {
+   "file": "img/icon_verao_calor.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_verao_cinza": {
+   "file": "img/icon_verao_cinza.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_verao_lendaria": {
+   "file": "img/icon_verao_lendaria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_outono_empurrao": {
+   "file": "img/icon_outono_empurrao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "icon_outono_pressa": {
+   "file": "img/icon_outono_pressa.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_outono_rajada": {
+   "file": "img/icon_outono_rajada.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_outono_dash": {
+   "file": "img/icon_outono_dash.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "icon_outono_ancora": {
+   "file": "img/icon_outono_ancora.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_outono_lendaria": {
+   "file": "img/icon_outono_lendaria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "icon_inverno_lento": {
+   "file": "img/icon_inverno_lento.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "icon_inverno_congela": {
+   "file": "img/icon_inverno_congela.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "icon_inverno_escudo": {
+   "file": "img/icon_inverno_escudo.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "icon_inverno_patins": {
+   "file": "img/icon_inverno_patins.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "icon_inverno_nevoa": {
+   "file": "img/icon_inverno_nevoa.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    47
+   ]
+  },
+  "icon_inverno_lendaria": {
+   "file": "img/icon_inverno_lendaria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_corda_tucum": {
+   "file": "img/item_corda_tucum.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_ponta_obsidiana": {
+   "file": "img/item_ponta_obsidiana.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_haste_ipe": {
+   "file": "img/item_haste_ipe.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    58
+   ]
+  },
+  "item_pena_gaviao": {
+   "file": "img/item_pena_gaviao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_dente_onca": {
+   "file": "img/item_dente_onca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_resina_jatoba": {
+   "file": "img/item_resina_jatoba.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_aljava_taboa": {
+   "file": "img/item_aljava_taboa.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_cabaca_veneno": {
+   "file": "img/item_cabaca_veneno.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_osso_jacare": {
+   "file": "img/item_osso_jacare.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_brasa_viva": {
+   "file": "img/item_brasa_viva.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "item_amuleto_lunar": {
+   "file": "img/item_amuleto_lunar.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "item_muiraquita": {
+   "file": "img/item_muiraquita.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_colar_sementes": {
+   "file": "img/item_colar_sementes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_olho_boto": {
+   "file": "img/item_olho_boto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_cristal_veu": {
+   "file": "img/item_cristal_veu.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_guizo_caxixi": {
+   "file": "img/item_guizo_caxixi.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_pena_arara": {
+   "file": "img/item_pena_arara.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_chocalho_maraca": {
+   "file": "img/item_chocalho_maraca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_anel_tucuma": {
+   "file": "img/item_anel_tucuma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_lagrima_jaci": {
+   "file": "img/item_lagrima_jaci.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    45
+   ]
+  },
+  "item_casco_tatu": {
+   "file": "img/item_casco_tatu.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_escama_sucuri": {
+   "file": "img/item_escama_sucuri.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "item_manto_folhas": {
+   "file": "img/item_manto_folhas.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "item_couro_anta": {
+   "file": "img/item_couro_anta.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_tanga_buriti": {
+   "file": "img/item_tanga_buriti.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "item_peitoral_casca": {
+   "file": "img/item_peitoral_casca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_capa_neblina": {
+   "file": "img/item_capa_neblina.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_bracadeira_couro": {
+   "file": "img/item_bracadeira_couro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_veste_urucum": {
+   "file": "img/item_veste_urucum.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "item_pele_capivara": {
+   "file": "img/item_pele_capivara.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_pena_seriema": {
+   "file": "img/item_pena_seriema.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "item_ima_magnetita": {
+   "file": "img/item_ima_magnetita.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_bolsa_cinzas": {
+   "file": "img/item_bolsa_cinzas.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_vagalume_preso": {
+   "file": "img/item_vagalume_preso.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_trevo_cerrado": {
+   "file": "img/item_trevo_cerrado.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_bussola_estrela": {
+   "file": "img/item_bussola_estrela.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_figa_madeira": {
+   "file": "img/item_figa_madeira.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_cuia_mate": {
+   "file": "img/item_cuia_mate.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_bolsa_sementes": {
+   "file": "img/item_bolsa_sementes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    47
+   ]
+  },
+  "item_apito_bambu": {
+   "file": "img/item_apito_bambu.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "item_cabeleira_curupira": {
+   "file": "img/item_cabeleira_curupira.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "ground_primavera": {
+   "file": "img/ground_primavera.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_verao": {
+   "file": "img/ground_verao.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_outono": {
+   "file": "img/ground_outono.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_inverno": {
+   "file": "img/ground_inverno.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  }
+ }
+}
