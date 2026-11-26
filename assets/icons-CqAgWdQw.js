@@ -1,0 +1,1 @@
+import{m as a,S as r,k as m}from"./index-DFbvArjo.js";function f(n,s,i=0,o=0){const t="item_"+n;if(!a.images[t])return null;const e=new r(m(t)[0]);return e.anchor.set(.5),e.scale.set(s/64),e.position.set(i,o),e.eventMode="none",e}export{f as i};
