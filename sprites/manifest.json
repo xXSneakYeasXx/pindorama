@@ -2726,6 +2726,166 @@
    "w": 32,
    "h": 32,
    "frames": 16
+  },
+  "loot_bag": {
+   "file": "img/loot_bag.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "loot_bag_runa": {
+   "file": "img/loot_bag_runa.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "icon_ouro": {
+   "file": "img/icon_ouro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    47
+   ]
+  },
+  "ouro_pilha": {
+   "file": "img/ouro_pilha.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "raiz_1": {
+   "file": "img/raiz_1.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "raiz_2": {
+   "file": "img/raiz_2.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "raiz_3": {
+   "file": "img/raiz_3.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "raiz_4": {
+   "file": "img/raiz_4.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "raiz_cristal": {
+   "file": "img/raiz_cristal.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "raiz_broto": {
+   "file": "img/raiz_broto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "loot_bag_ouro": {
+   "file": "img/loot_bag_ouro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "ouro_monte": {
+   "file": "img/ouro_monte.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "raiz_arco": {
+   "file": "img/raiz_arco.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "raiz_flor": {
+   "file": "img/raiz_flor.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "raiz_tentaculo": {
+   "file": "img/raiz_tentaculo.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "ouro_onca": {
+   "file": "img/ouro_onca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
   }
  }
 }
