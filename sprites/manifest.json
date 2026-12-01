@@ -2886,6 +2886,236 @@
     32,
     51
    ]
+  },
+  "mat_lendario": {
+   "file": "img/mat_lendario.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "mat_cristal": {
+   "file": "img/mat_cristal.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "mat_frag_primavera": {
+   "file": "img/mat_frag_primavera.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "mat_frag_verao": {
+   "file": "img/mat_frag_verao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "mat_frag_outono": {
+   "file": "img/mat_frag_outono.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "mat_frag_inverno": {
+   "file": "img/mat_frag_inverno.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "mold_arma": {
+   "file": "img/mold_arma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "mold_amuleto": {
+   "file": "img/mold_amuleto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "mold_vestes": {
+   "file": "img/mold_vestes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "mold_talisma": {
+   "file": "img/mold_talisma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_arc_mata_atlantica_araci_arma": {
+   "file": "img/item_arc_mata_atlantica_araci_arma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "item_arc_mata_atlantica_araci_amuleto": {
+   "file": "img/item_arc_mata_atlantica_araci_amuleto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_arc_mata_atlantica_araci_vestes": {
+   "file": "img/item_arc_mata_atlantica_araci_vestes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_arc_mata_atlantica_araci_talisma": {
+   "file": "img/item_arc_mata_atlantica_araci_talisma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    50
+   ]
+  },
+  "item_arc_mata_atlantica_ubirajara_arma": {
+   "file": "img/item_arc_mata_atlantica_ubirajara_arma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_arc_mata_atlantica_ubirajara_amuleto": {
+   "file": "img/item_arc_mata_atlantica_ubirajara_amuleto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "item_arc_mata_atlantica_ubirajara_vestes": {
+   "file": "img/item_arc_mata_atlantica_ubirajara_vestes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "item_arc_mata_atlantica_ubirajara_talisma": {
+   "file": "img/item_arc_mata_atlantica_ubirajara_talisma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "item_arc_mata_atlantica_jaci_arma": {
+   "file": "img/item_arc_mata_atlantica_jaci_arma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_arc_mata_atlantica_jaci_amuleto": {
+   "file": "img/item_arc_mata_atlantica_jaci_amuleto.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "item_arc_mata_atlantica_jaci_vestes": {
+   "file": "img/item_arc_mata_atlantica_jaci_vestes.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_arc_mata_atlantica_jaci_talisma": {
+   "file": "img/item_arc_mata_atlantica_jaci_talisma.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "npc_mercador": {
+   "file": "img/npc_mercador.png",
+   "w": 128,
+   "h": 160,
+   "frames": 1,
+   "anchor": [
+    64,
+    148
+   ]
   }
  }
 }
