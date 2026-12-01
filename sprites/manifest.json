@@ -3116,6 +3116,326 @@
     64,
     148
    ]
+  },
+  "ui_essencia": {
+   "file": "img/ui_essencia.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    44
+   ]
+  },
+  "el_verao": {
+   "file": "img/el_verao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "el_outono": {
+   "file": "img/el_outono.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "el_inverno": {
+   "file": "img/el_inverno.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "el_primavera": {
+   "file": "img/el_primavera.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "set_cacador": {
+   "file": "img/set_cacador.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "set_guardiao": {
+   "file": "img/set_guardiao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "set_urucum": {
+   "file": "img/set_urucum.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    51
+   ]
+  },
+  "set_lua": {
+   "file": "img/set_lua.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "set_rio": {
+   "file": "img/set_rio.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    48
+   ]
+  },
+  "ch_correria": {
+   "file": "img/ch_correria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    43
+   ]
+  },
+  "ch_horda": {
+   "file": "img/ch_horda.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "ch_vidro": {
+   "file": "img/ch_vidro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    45
+   ]
+  },
+  "ch_seca": {
+   "file": "img/ch_seca.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "ch_puro": {
+   "file": "img/ch_puro.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    49
+   ]
+  },
+  "ui_infinito": {
+   "file": "img/ui_infinito.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    43
+   ]
+  },
+  "ach_primeira_vitoria": {
+   "file": "img/ach_primeira_vitoria.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    52
+   ]
+  },
+  "ach_intocavel": {
+   "file": "img/ach_intocavel.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "ach_sequencia_200": {
+   "file": "img/ach_sequencia_200.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "ach_abates_1000": {
+   "file": "img/ach_abates_1000.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "ach_abates_10000": {
+   "file": "img/ach_abates_10000.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "ach_golpe_200": {
+   "file": "img/ach_golpe_200.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "ach_bugio": {
+   "file": "img/ach_bugio.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "ach_curupira": {
+   "file": "img/ach_curupira.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "ach_estacao": {
+   "file": "img/ach_estacao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "ach_ciclo": {
+   "file": "img/ach_ciclo.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    57
+   ]
+  },
+  "ach_infinito_20": {
+   "file": "img/ach_infinito_20.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
+  },
+  "ach_ousado": {
+   "file": "img/ach_ousado.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "ach_lendario": {
+   "file": "img/ach_lendario.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "ach_trio": {
+   "file": "img/ach_trio.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "ach_enciclopedia": {
+   "file": "img/ach_enciclopedia.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "ach_primeira_arcana": {
+   "file": "img/ach_primeira_arcana.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
   }
  }
 }
