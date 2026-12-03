@@ -1,0 +1,121 @@
+import{A as e}from"./Geometry-BS4YPxh4.js";import{u as t}from"./Filter-DphNvL03.js";import{n}from"./CanvasRenderer-C0IwJGNi.js";import"./audio-DuEDqXPh.js";import{a as r,f as i,g as a}from"./lighting-OwNqvbIi.js";import{t as o}from"./version-QBcVcXhm.js";import{t as s}from"./screen-tkVuAX9x.js";import{l as c}from"./index-DeMWrJ9V.js";var l=`# Histórico de versões
+
+Cada mudança pedida soma 0,1 na versão (v0.9 → v1.0 → v1.1 ...). O número fica em \`src/version.ts\` (\`CHANGES\`).
+
+| Versão | Mudança |
+|---|---|
+| v0.1 | Primeira animação da Araci com os sprites do PixelLab |
+| v0.2 | Projeto web para teste (Vite + PixiJS) |
+| v0.3 | Flecha refeita, com 3 variações de efeito |
+| v0.4 | Vórtice em hélice como flecha especial (arco no nível máximo) |
+| v0.5 | Geração dos assets da lista do PixelLab |
+| v0.6 | Melhores animações e assets possíveis |
+| v0.7 | Visual inspirado no vídeo de referência (escuro e iluminado) |
+| v0.8 | Sprites menores com mais detalhe, testes de escala |
+| v0.9 | Heróis em 96 px com luz e animações mais suaves |
+| v1.0 | Pacote 1 de animações (idle, dano, morte, inimigos, chefes) |
+| v1.1 | Ícones |
+| v1.2 | Chão (tiles) |
+| v1.3 | Shaders e vaga-lumes presos ao mundo |
+| v1.4 | Coesão do cenário |
+| v1.5 | Desempenho (FPS baixo) |
+| v1.6 | Jogo publicado num site para testar de qualquer lugar |
+| v1.7 | Compatível com celular deitado |
+| v1.8 | Hospedagem grátis no GitHub Pages |
+| v1.9 | Correção de erro no site |
+| v2.0 | Zoom da tela nas configurações |
+| v2.1 | Globo: eixo vertical do mouse corrigido |
+| v2.2 | Habilidade da Araci mirável |
+| v2.3 | Mirar e andar: herói anda de costas mirando |
+| v2.4 | Animação da Jaci soltando o poder andando de costas |
+| v2.5 | Configurações no pause |
+| v2.6 | Q da Jaci onde está o mouse / segurando o botão no celular |
+| v2.7 | Cinzas viram ouro; armas sobem de nível com ouro |
+| v2.8 | Botões das configurações sumindo (fase teste) |
+| v2.9 | Travamento no fim da fase |
+| v3.0 | Mira do Q da Jaci mais discreta |
+| v3.1 | Correção: mira do Q, não o arco |
+| v3.2 | Visual mais limpo e segundo travamento no fim da fase |
+| v3.3 | Círculos da Araci com menos efeito |
+| v3.4 | Orbe da Jaci refeita e novo efeito do Halo das Marés |
+| v3.5 | Atalho do iPhone se atualiza sozinho |
+| v3.6 | Menos partículas e vaga-lumes, sem efeitos apagados |
+| v3.7 | Mira do Q alcança tudo para baixo no celular |
+| v3.8 | Sem cópias apagadas (bloom) em todo o jogo |
+| v3.9 | Halo das Marés comprado com ouro; zoom da mira no celular |
+| v4.0 | Assinaturas dos três heróis compradas com ouro |
+| v4.1 | Código em repositório privado; formas de arma equipáveis |
+| v4.2 | Número da versão no menu e aviso "Atualizar" |
+| v4.3 | Heróis liberados só ao concluir a fase deles; botão Modo debug no lugar de Fases rápidas |
+| v4.4 | Menu novo: arte de fundo, título no centro, opções à esquerda, versão longe do canto; música de natureza no menu |
+| v4.5 | Ícone do jogo (atalho do iPhone, aba do navegador e Android) |
+| v4.6 | Nova música da partida e do chefe (tambor, ganzá, baixo, kalimba e flauta) |
+| v4.7 | Aviso discreto de atualização no meio da partida |
+| v4.8 | Aviso de atualização da partida no topo, abaixo do relógio |
+| v4.9 | Fases de 10 min: líder do bando (mini chefe) aos 3, 6 e 9 min; a Âncora desperta ao matar o dos 9 min e o rito precisa acabar até 10:00 |
+| v5.0 | Sem derrota aos 10 min (a Âncora espera o último líder); fase rápida de 5 min com líderes aos 2, 3 e 4 min |
+| v5.1 | Líderes de bando são o bicho da própria fase (nome + Alfa), um pouco maiores, com contorno vermelho e barra de vida |
+| v5.2 | Enxame na clareira vem com o Sagui Alfa |
+| v5.3 | Contorno do líder sem filtro (bichos sumindo no celular); drops de XP e energia mais chamativos e sem tremer; relógio com o total e o próximo evento |
+| v5.4 | XP sem tremer ao ser puxado; relógio só com o tempo e evento só com o nome; flecha da Araci sai da frente do arco |
+| v5.5 | Pétalas e pólen da primavera desenhados (antes pareciam quadrados); ataque dos heróis não é mais cortado (cabe na recarga, dano não interrompe); mira fixa no alvo, sem virar de um lado pro outro |
+| v5.6 | Araci andando de costas atirando: laço do arco puxado contínuo, sem piscar entre os tiros |
+| v5.7 | Tiro sempre com animação completa: alvo fixo até o tiro sair, recarga espera o fim do golpe; andando de costas a Araci faz o tiro inteiro |
+| v5.8 | Bichos invisíveis no celular: texturas não são mais descarregadas no meio da fase; contorno do líder usa 1 textura por folha; registro de erros no menu (Modo debug) |
+| v5.9 | Causa do sumiço achada: o contorno do líder quebrava o Pixi ao apagar o corpo (bichos e herói ficavam invisíveis); travas contra NaN e checagem no registro |
+| v6.0 | Cartas: no máximo 5 passivas e 5 habilidades especiais por partida (depois só para subir as escolhidas); tudo no máximo vira carta de +200 de ouro; HUD mostra armas, um "|" e as habilidades escolhidas |
+| v6.1 | PixiJS 8.23 (antes 8.6.6), Vite 6.4 e TypeScript 5.9; módulos de desenho importados para o build publicado; degradês no formato novo; coletor novo desligado |
+| v6.2 | Vite 8.3 e TypeScript 7.0 (build 0,4 s em vez de 3 s; checagem 2x mais rápida); configuração do Vite no formato novo |
+| v6.3 | Mais fluido: drops de XP e energia em imagens prontas (quadro pesado caiu de ~15 ms para ~6 ms) e brilho de dano dos bichos fora do desenho quando apagado; HUD: à esquerda do "|" só o que é do herói, à direita tudo o que foi pego na partida |
+| v6.4 | Contorno do líder some quando ele morre (antes ficava em pé ao lado do corpo) |
+| v6.5 | Movimento sem tremido (câmera e personagens arredondados juntos na tela); imagens enviadas à placa de vídeo no carregamento (sem travadinha quando bicho novo aparece); medidor de FPS no Modo debug |
+| v6.6 | Desempenho: resolução interna até Full HD, gradação dentro do pós-efeito (1 passada a menos), qualidade automática abaixo de 45 FPS, aviso de placa integrada/sem aceleração, placa no medidor; HUD só com armas + chip ✦, habilidades na pausa e embaixo das cartas |
+| v6.7 | Itens vão para o inventário assim que a tela de resultado abre (antes só ao clicar em Continuar); na derrota o item mais raro já vem escolhido; aviso de inventário cheio; itens ganhos no Modo debug ficam ao desligar |
+| v6.8 | Pede a placa de vídeo de alto desempenho; Configurações mostram a placa em uso, botão para trocar (recarrega já com ela) e ajuda passo a passo para ligar a aceleração no Chrome/Edge |
+| v6.9 | Bolsa da partida gravada a cada item pego; se a partida for interrompida (aba fechada, página atualizada, Reiniciar fase), os itens voltam para o inventário com aviso |
+| v7.0 | Líderes da fenda (fases 3-5) avisam "Líder do bando", nunca se escondem na mata, seta vermelha aponta onde estão, topo mostra "Derrote o X · líderes N/3" e a morte conta na tela; resultado com muitos itens encolhe para os botões caberem |
+| v7.1 | Resultado com mais de 6 itens mostra uma grade só de ícones; tocar mostra nome e atributo (e escolhe o item na derrota) |
+| v7.2 | Atualização no fim da partida: se sair versão nova durante o jogo, os botões do resultado viram "Atualizar e continuar/repetir", instalam e voltam para onde o jogador ia |
+| v7.3 | Botão "Equipar melhores" no Inventário: equipa o item mais forte de cada espaço (raridade, nível, aprimoramento e afixos) no herói selecionado |
+| v7.4 | iPhone: textos de debug sem ampliação automática, registro de erros vira botão "Erros (N)", Configurações em 2 colunas em telas baixas, barra de nível e HUD dentro da área segura; opção "Mostrar FPS" (Configurações e pausa) |
+| v7.5 | Sem o aviso de "placa de vídeo integrada" no menu (o aviso de aceleração desligada continua) |
+| v7.6 | Mapa: o "arbusto" sem imagem (dois círculos verdes chapados no chão) virou bromélia |
+| v7.7 | Registro de erros: nome da tela certo (Menu, Partida...), menor (3 linhas) e à direita, sem cobrir os botões do menu |
+| v7.8 | Resumo de combate no fim da partida: dano de cada arma/habilidade/carta, maior golpe e o que mais machucou |
+| v7.9 | Modo Infinito (libera ao concluir as 5 fases da estação; dificuldade sobe por minuto, líder a cada 3 min, recorde por herói) e Desafios na preparação (Correria, Horda, Coração de Vidro, Seca, Só o Herói) com bônus de recompensa |
+| v8.0 | Enciclopédia do Véu no menu: fichas das 15 criaturas (abrem ao derrotar; lenda após várias derrotas) e 18 Conquistas com recompensa em ouro (aviso no resultado) |
+| v8.1 | Itens: 5 conjuntos com bônus de 2 e 4 peças (mostrados no Inventário), botão Desmanchar fracos (comuns/incomuns soltos, com confirmação) e botões do item reorganizados |
+| v8.2 | Dicas da primeira partida (andar, esquiva, cartas, habilidade, mata, líder, Âncora, itens; uma vez cada, opção nas Configurações) e vibração no celular (dano, nível, líder, chefe; opção nas Configurações) |
+| v8.3 | Texto em HD: letras com filtro suave e mipmaps (sem serrilhado ao reduzir/ampliar a interface) e resolução maior |
+| v8.4 | Sandbox: "Voltar ao mapa" pela pausa travava o jogo (a partida ficava presa em pausa) |
+| v8.5 | Inventário com o herói no meio e os 4 espaços em volta; botão Ferreiro (bigorna) abre a tela dos Sets Arcanos por bioma e por herói (forja ainda desligada) |
+| v8.6 | Botão Ferreiro no canto superior do painel do herói, no inventário |
+| v8.7 | Herói do inventário (e criaturas da Enciclopédia) apoiados no chão: usa a âncora do pé do sprite |
+| v8.8 | Ferreiro: Set Arcano por bioma, cada molde no chefe da fase 5 de uma estação (Primavera Arma, Verão Amuleto, Outono Vestes, Inverno Talismã); herói vem do inventário, sem escolher |
+| v8.9 | Perfil por herói: inventário, fases, recordes e santuário separados por herói (o save antigo fica com a Araci); ouro, Essência, Enciclopédia, conquistas e configurações são globais. Escolher o herói em Heróis ou na preparação troca o perfil |
+| v9.0 | Ferreiro novo: bigorna com Forjar e abas Aprimorar (funciona), Atributos (troca/adiciona com Essência; materiais de estação em breve) e Sets (biomas e 4 espaços com dica do que falta). Mercador Ambulante ao lado do Ferreiro (estoque em breve) |
+| v9.1 | Forja do Set Arcano ligada: Bugio dá Fragmento Lendário, elites Cristal Arcano e líderes o Fragmento da estação (50%); Curupira dá o molde da estação (25%). Forjar: 2 Lendários + 4 Cristais + 6 Fragmentos da estação + 800 de ouro, 25% de chance (falha perde metade, molde fica), qualidade Comum/Fina/Perfeita. Raridade Arcana, +1 a +5 com Fragmento Lendário, elementos de estação nos itens (fogo, vento, gelo, neutro) |
+| v9.2 | Reforjar a qualidade da peça Arcana já forjada (aba Sets): 1 Fragmento Lendário + 1 Cristal Arcano, sorteia de novo 60/30/10 (pode subir ou descer) |
+| v9.3 | Efeitos das 12 peças Arcanas e bônus de set completo funcionando no combate (Araci: flecha rúnica extra, energia em dobro, corrida após esquiva, brasas 2x, Pulso duplo; Ubirajara: onda na estocada, +30% em presos, armadura cercado, Pedra do Trovão, dois anéis; Jaci: orbe extra, cura no Eclipse, escudo, Eclipse maior, buraco de 3 s) |
+| v9.4 | Mercador Ambulante funcionando (valores provisórios): 5 itens por dia por herói (90 a 1.200 de ouro), item da semana lendário +2 por 2.500 e aba Vender (paga o dobro do desmanche; não compra equipados, favoritos nem Arcanos) |
+| v9.5 | Enciclopédia ganha a aba Materiais (de onde cai cada material e molde, quanto o herói tem); 5 conquistas da forja (Planta Antiga, Mãos de Ferreiro, Set Arcano Completo, Obra-prima, Alma da Estação), pagas na hora no Ferreiro; resumo de combate mostra o dano dos efeitos Arcanos |
+| v9.6 | Arte nova (PixelLab): ícones dos 6 materiais, dos 4 moldes e das 12 peças Arcanas, e o Mercador Ambulante desenhado na banca |
+| v9.7 | Ícones novos (PixelLab): conquistas (Enciclopédia e aviso no resultado), Essência do Véu, 4 elementos, 5 conjuntos de itens, 5 desafios e Modo Infinito |
+| v9.8 | Tela cheia: a faixa de baixo ficava sem a luz/escuridão do mapa (camada de luz não crescia); opção Tela cheia nas Configurações e na pausa, com o Esc preso ao jogo (segurar Esc sai); tecla P também pausa; a dica some durante a pausa |
+| v9.9 | Tela Heróis sem as abas de herói: mostra o herói em uso (a troca de herói fica na preparação da fase) |
+| v10.0 | Ondas: a tela não fica mais vazia. O respiro de 4 s por minuto só acontece com 15+ inimigos em campo; com menos de 10 vivos as ondas vêm 2x mais rápido; com a Âncora acesa continua vindo um fio de inimigos |
+| v10.1 | Inimigos presos atrás de árvores dentro da mata (invisíveis) ou muito longe voltam para perto do herói, fora da tela: a fase não fica mais vazia por um tempo |
+| v10.2 | Bandos dos líderes maiores (6 a 24 bichos; Mordalume 14, antes 9) e nascendo em volta do herói, fora da tela, em vez de numa fenda distante |
+| v10.3 | Resultado da vitória ganha o botão "Próxima fase" (vai direto à preparação da fase seguinte; depois da fase 5, à fase 1 da próxima estação); as ondas não têm mais pausa: os inimigos vêm sem parar |
+| v10.4 | Menu principal: depois de concluir alguma fase, o botão Campanha vira "Continuar · Fase N · Estação" e leva direto à preparação da próxima fase do herói em uso |
+| v10.5 | Inventário: botões Habilidades (melhorias do herói), Mercador e Ferreiro do mesmo tamanho no topo; o botão Heróis saiu do menu e o "Heróis e equipamentos" saiu da tela do bioma (tudo pelo Inventário) |
+| v10.6 | Pausa mostra as informações da fase: bioma, fase, estação (vida e quantidade dos inimigos, mecânica), objetivo atual com o próximo evento, desafios ativos, tempo e abates |
+| v10.7 | Novo drop: Ímã (ferradura vermelha) que puxa todas as gemas, moedas e itens do mapa. Cai dos líderes com 50% e dos inimigos comuns com ~0,25% (garantido a cada ~450 abates sem ímã); no máximo 2 no mapa |
+| v10.8 | Corrige a linha escura enorme que cruzava a tela quando havia um ímã no chão (o arco do desenho ligava ao último desenho do quadro) |
+| v10.9 | Ímã com a mesma raridade do item de vida (0,6% por abate, garantido a cada ~260 abates; líderes 50%) e puxando o mapa inteiro, inclusive o que cair nos 2 s seguintes |
+| v11.0 | Corrige trava depois da Âncora (corpo de inimigo duplicado dava erro a cada quadro); colisão na Âncora, troncos inteiros, cogumelos e pedras; itens caem pela metade; Mercador sempre responde ao clique e diz o motivo; resultado com Próxima fase, Repetir, Mapa do bioma, Inventário, Resumo e um só Atualizar (reinicia e volta para a próxima fase); desmanche em massa por raridade |
+| v11.1 | Fases de chefe (Bugio e Curupira): o chefe aparece assim que a Âncora desperta, sem rito; derrotá-lo encerra a fase |
+| v11.2 | Novidades: clicar na versão, no canto do menu, abre as notas de todas as atualizações (da mais nova para a mais antiga), com rolagem pela roda do mouse ou arrastando |
+| v11.3 | Versão do menu em branco, dentro de um botão inteiro clicável (abre as Novidades) |
+| v11.4 | Mata Atlântica ganha 3 bichos (Mico-leão-dourado, Muriqui como líder, Borboleta-coruja em bando) e a Viúva-negra rara a partir da fase 2 (3%, 5%, 7%, 10%); efeitos no herói com aviso no HUD: Ferrugíneo queima, Mordalume envenena, Perereca deixa lento na queda do salto, Vespa de Vidro envenena e deixa lento, Viúva-negra cega (tela escura em volta), deixa lento e envenena, bichos Ígneos queimam; poça de fogo do Verão vira chamas de verdade (fogo, brasas, fumaça e luz) e deixa queimando |
+`,u=900;function d(e){let t=[],n=0,r=``;for(let i of e)i===`(`?n++:i===`)`&&(n=Math.max(0,n-1)),i===`;`&&n===0?(r.trim()&&t.push(r.trim()),r=``):r+=i;return r.trim()&&t.push(r.trim()),t}function f(){let e=[];for(let t of l.split(/\r?\n/)){let n=/^\|\s*(v\d+\.\d+)\s*\|\s*(.+?)\s*\|\s*$/.exec(t);if(!n)continue;let r=d(n[2].replace(/`/g,``)).map(e=>e.charAt(0).toUpperCase()+e.slice(1));e.push({v:n[1],items:r})}return e.reverse()}var p=class extends s{box=new t;list=new t;maskG=new n;scroll=0;contentH=0;viewH=400;drag=null;onWheel=e=>{this.scrollBy(e.deltaY)};constructor(){super(`Novidades`,()=>c.menu()),this.content.addChild(this.box);let e=new n;this.box.addChild(e,this.list,this.maskG),this.list.mask=this.maskG;let t=0,i=f();i.forEach((e,s)=>{let c=e.v===o,l=a(c?`${e.v}  ·  versão atual`:e.v,17,c?16765802:16769200,{fontWeight:`800`});l.position.set(24,t),this.list.addChild(l),t+=26;for(let i of e.items){let e=new n().circle(32,t+9,3).fill(c?16765802:r.muted),o=a(i,13,r.text,{wordWrap:!0,wordWrapWidth:820,lineHeight:19});o.position.set(44,t),this.list.addChild(e,o),t+=o.height+6}t+=14,s<i.length-1&&this.list.addChild(new n().rect(24,t-8,852,1).fill({color:16777215,alpha:.08}))}),this.contentH=t,this.bgG=e,this.box.eventMode=`static`,this.box.on(`pointerdown`,e=>{this.drag={y:e.global.y,s:this.scroll}}),this.box.on(`globalpointermove`,e=>{this.drag&&this.setScroll(this.drag.s-(e.global.y-this.drag.y)/this.box.scale.y)}),this.box.on(`pointerup`,()=>{this.drag=null}),this.box.on(`pointerupoutside`,()=>{this.drag=null}),window.addEventListener(`wheel`,this.onWheel,{passive:!0})}exit(){window.removeEventListener(`wheel`,this.onWheel)}scrollBy(e){this.setScroll(this.scroll+e*.8)}setScroll(e){this.scroll=Math.max(0,Math.min(Math.max(0,this.contentH-this.viewH+20),e)),this.list.y=16-this.scroll}lw=0;lh=0;layout(t,n){this.lw=t,this.lh=n;let r=Math.min(1,(t-40)/u);this.box.scale.set(r),this.viewH=Math.max(200,(n-110)/r),this.box.position.set(t/2-u*r/2,92);let a=this.bgG;a.clear(),i(a,0,0,u,this.viewH,{r:16,alpha:.92}),this.maskG.clear().rect(0,4,u,this.viewH-8).fill(16777215),this.box.hitArea=new e(0,0,u,this.viewH),this.setScroll(this.scroll)}};export{p as NewsScene};
