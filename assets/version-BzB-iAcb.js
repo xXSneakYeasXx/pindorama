@@ -1,0 +1,1 @@
+var e=`v12.2`;export{e as t};
