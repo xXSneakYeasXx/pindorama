@@ -1040,6 +1040,16 @@
      "frames": 16,
      "fps": 11,
      "loop": false
+    },
+    "purify": {
+     "sheet": "curupira/purify.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 17,
+     "fps": 9,
+     "loop": false,
+     "cols": 16
     }
    }
   },
@@ -3649,6 +3659,26 @@
    "anchor": [
     32,
     55
+   ]
+  },
+  "chest_boss_open": {
+   "file": "img/chest_boss_open.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    87
+   ]
+  },
+  "chest_boss": {
+   "file": "img/chest_boss.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    87
    ]
   }
  }
