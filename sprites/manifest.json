@@ -1766,6 +1766,59 @@
      "loop": false
     }
    }
+  },
+  "sagui_veneno": {
+   "frame": [
+    120,
+    120
+   ],
+   "anchor": [
+    60,
+    98
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sagui_veneno/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sagui_veneno/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sagui_veneno/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
