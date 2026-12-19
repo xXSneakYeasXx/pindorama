@@ -1819,6 +1819,165 @@
      "loop": false
     }
    }
+  },
+  "muriqui_veneno": {
+   "frame": [
+    116,
+    116
+   ],
+   "anchor": [
+    58,
+    95
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "muriqui_veneno/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "muriqui_veneno/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 18,
+     "loop": true
+    },
+    "death": {
+     "sheet": "muriqui_veneno/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "filho_lodo_veneno": {
+   "frame": [
+    148,
+    148
+   ],
+   "anchor": [
+    74,
+    122
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "filho_lodo_veneno/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "filho_lodo_veneno/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 14,
+     "loop": true
+    },
+    "death": {
+     "sheet": "filho_lodo_veneno/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 7,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "sapo_fenda_veneno": {
+   "frame": [
+    136,
+    136
+   ],
+   "anchor": [
+    68,
+    110
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "sapo_fenda_veneno/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "sapo_fenda_veneno/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 19,
+     "loop": true
+    },
+    "death": {
+     "sheet": "sapo_fenda_veneno/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
