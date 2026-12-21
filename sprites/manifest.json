@@ -2308,6 +2308,71 @@
      "loop": false
     }
    }
+  },
+  "batraquio": {
+   "frame": [
+    240,
+    240
+   ],
+   "anchor": [
+    120,
+    180
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "batraquio/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "batraquio/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "batraquio/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "batraquio/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 9,
+     "fps": 12,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
