@@ -3892,6 +3892,30 @@
     64,
     87
    ]
+  },
+  "riacho_primavera": {
+   "file": "img/riacho_primavera.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "riacho_verao": {
+   "file": "img/riacho_verao.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "riacho_outono": {
+   "file": "img/riacho_outono.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "riacho_inverno": {
+   "file": "img/riacho_inverno.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
   }
  }
 }
