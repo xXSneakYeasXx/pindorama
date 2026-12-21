@@ -2373,6 +2373,295 @@
      "loop": false
     }
    }
+  },
+  "seriema": {
+   "frame": [
+    132,
+    132
+   ],
+   "anchor": [
+    66,
+    107
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "seriema/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "seriema/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "seriema/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "quati": {
+   "frame": [
+    136,
+    136
+   ],
+   "anchor": [
+    68,
+    105
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "quati/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "quati/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "quati/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "cupim": {
+   "frame": [
+    100,
+    100
+   ],
+   "anchor": [
+    50,
+    68
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "cupim/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "cupim/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "cupim/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "lobo_guara": {
+   "frame": [
+    168,
+    168
+   ],
+   "anchor": [
+    84,
+    134
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "lobo_guara/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "lobo_guara/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "lobo_guara/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "lobo_guara/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "boitata": {
+   "frame": [
+    244,
+    244
+   ],
+   "anchor": [
+    122,
+    199
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "boitata/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "boitata/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "boitata/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "boitata/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
@@ -4311,6 +4600,90 @@
    "w": 32,
    "h": 32,
    "frames": 16
+  },
+  "ground_cerrado_primavera": {
+   "file": "img/ground_cerrado_primavera.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_cerrado_verao": {
+   "file": "img/ground_cerrado_verao.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_cerrado_outono": {
+   "file": "img/ground_cerrado_outono.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_cerrado_inverno": {
+   "file": "img/ground_cerrado_inverno.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "prop_pequizeiro": {
+   "file": "img/prop_pequizeiro.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    230
+   ]
+  },
+  "prop_retorcida": {
+   "file": "img/prop_retorcida.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    235
+   ]
+  },
+  "prop_ipe_amarelo": {
+   "file": "img/prop_ipe_amarelo.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    240
+   ]
+  },
+  "prop_cupinzeiro": {
+   "file": "img/prop_cupinzeiro.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    116
+   ]
+  },
+  "prop_capim_alto": {
+   "file": "img/prop_capim_alto.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    92
+   ]
+  },
+  "prop_pedra_cerrado": {
+   "file": "img/prop_pedra_cerrado.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    97
+   ]
   }
  }
 }
