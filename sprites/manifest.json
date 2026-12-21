@@ -1978,6 +1978,336 @@
      "loop": false
     }
    }
+  },
+  "perereca_fogo": {
+   "frame": [
+    124,
+    124
+   ],
+   "anchor": [
+    62,
+    94
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "perereca_fogo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "perereca_fogo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "perereca_fogo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "coruja_gelo": {
+   "frame": [
+    164,
+    164
+   ],
+   "anchor": [
+    82,
+    136
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "coruja_gelo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "coruja_gelo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "coruja_gelo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "coruja_gelo/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 9,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "mico_vento": {
+   "frame": [
+    124,
+    124
+   ],
+   "anchor": [
+    62,
+    102
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "mico_vento/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "mico_vento/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "mico_vento/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "borboleta_gelo": {
+   "frame": [
+    132,
+    132
+   ],
+   "anchor": [
+    66,
+    104
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "borboleta_gelo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "borboleta_gelo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "borboleta_gelo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "ferrugineo_gelo": {
+   "frame": [
+    120,
+    120
+   ],
+   "anchor": [
+    60,
+    100
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ferrugineo_gelo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ferrugineo_gelo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "ferrugineo_gelo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "mordalume_fogo": {
+   "frame": [
+    128,
+    128
+   ],
+   "anchor": [
+    64,
+    97
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "mordalume_fogo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "mordalume_fogo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 17,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "mordalume_fogo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 9,
+     "fps": 13,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
