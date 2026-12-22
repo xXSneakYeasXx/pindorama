@@ -8403,6 +8403,66 @@
     60,
     81
    ]
+  },
+  "item_olho_boitata": {
+   "file": "img/item_olho_boitata.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_chama_mula": {
+   "file": "img/item_chama_mula.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    56
+   ]
+  },
+  "item_carbunculo_teiniagua": {
+   "file": "img/item_carbunculo_teiniagua.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    58
+   ]
+  },
+  "item_coroa_minhocao": {
+   "file": "img/item_coroa_minhocao.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    53
+   ]
+  },
+  "item_pelo_mapinguari": {
+   "file": "img/item_pelo_mapinguari.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    55
+   ]
+  },
+  "item_escama_ipupiara": {
+   "file": "img/item_escama_ipupiara.png",
+   "w": 64,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    32,
+    54
+   ]
   }
  }
 }
