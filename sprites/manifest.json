@@ -5311,6 +5311,596 @@
      "loop": false
     }
    }
+  },
+  "caranguejo_cristalino": {
+   "frame": [
+    124,
+    124
+   ],
+   "anchor": [
+    62,
+    97
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "caranguejo_cristalino/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "caranguejo_cristalino/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "caranguejo_cristalino/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "gaivota_saqueadora": {
+   "frame": [
+    112,
+    112
+   ],
+   "anchor": [
+    56,
+    77
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "gaivota_saqueadora/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "gaivota_saqueadora/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "gaivota_saqueadora/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "agua_viva": {
+   "frame": [
+    124,
+    124
+   ],
+   "anchor": [
+    62,
+    104
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "agua_viva/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "agua_viva/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "agua_viva/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "ourico_quartzo": {
+   "frame": [
+    112,
+    112
+   ],
+   "anchor": [
+    56,
+    92
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ourico_quartzo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ourico_quartzo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "ourico_quartzo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "peixe_prisma": {
+   "frame": [
+    128,
+    128
+   ],
+   "anchor": [
+    64,
+    105
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "peixe_prisma/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "peixe_prisma/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "peixe_prisma/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "tartaruga_abissal": {
+   "frame": [
+    164,
+    164
+   ],
+   "anchor": [
+    82,
+    128
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "tartaruga_abissal/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "tartaruga_abissal/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "tartaruga_abissal/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "tartaruga_abissal/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "ossada_baleia": {
+   "frame": [
+    252,
+    252
+   ],
+   "anchor": [
+    126,
+    197
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ossada_baleia/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ossada_baleia/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "ossada_baleia/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "ossada_baleia/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "arraia_vidro": {
+   "frame": [
+    184,
+    184
+   ],
+   "anchor": [
+    92,
+    143
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "arraia_vidro/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "arraia_vidro/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "arraia_vidro/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "arraia_vidro/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "ipupiara": {
+   "frame": [
+    200,
+    200
+   ],
+   "anchor": [
+    100,
+    151
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "ipupiara/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "ipupiara/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "ipupiara/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "ipupiara/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "recife_vivo": {
+   "frame": [
+    160,
+    160
+   ],
+   "anchor": [
+    80,
+    130
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "recife_vivo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "recife_vivo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "recife_vivo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "recife_vivo/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
@@ -7728,6 +8318,90 @@
    "anchor": [
     60,
     106
+   ]
+  },
+  "ground_litoral_primavera": {
+   "file": "img/ground_litoral_primavera.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_litoral_verao": {
+   "file": "img/ground_litoral_verao.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_litoral_outono": {
+   "file": "img/ground_litoral_outono.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_litoral_inverno": {
+   "file": "img/ground_litoral_inverno.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "prop_coqueiro": {
+   "file": "img/prop_coqueiro.png",
+   "w": 200,
+   "h": 240,
+   "frames": 1,
+   "anchor": [
+    100,
+    222
+   ]
+  },
+  "prop_mangue": {
+   "file": "img/prop_mangue.png",
+   "w": 200,
+   "h": 200,
+   "frames": 1,
+   "anchor": [
+    100,
+    179
+   ]
+  },
+  "prop_jangada": {
+   "file": "img/prop_jangada.png",
+   "w": 160,
+   "h": 176,
+   "frames": 1,
+   "anchor": [
+    80,
+    143
+   ]
+  },
+  "prop_coral": {
+   "file": "img/prop_coral.png",
+   "w": 96,
+   "h": 88,
+   "frames": 1,
+   "anchor": [
+    48,
+    75
+   ]
+  },
+  "prop_concha": {
+   "file": "img/prop_concha.png",
+   "w": 80,
+   "h": 64,
+   "frames": 1,
+   "anchor": [
+    40,
+    49
+   ]
+  },
+  "prop_rocha_mar": {
+   "file": "img/prop_rocha_mar.png",
+   "w": 120,
+   "h": 96,
+   "frames": 1,
+   "anchor": [
+    60,
+    81
    ]
   }
  }
