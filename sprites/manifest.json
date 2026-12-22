@@ -2963,6 +2963,584 @@
      "loop": false
     }
    }
+  },
+  "cacto_andante": {
+   "frame": [
+    120,
+    120
+   ],
+   "anchor": [
+    60,
+    98
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "cacto_andante/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "cacto_andante/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "cacto_andante/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "asa_branca": {
+   "frame": [
+    112,
+    112
+   ],
+   "anchor": [
+    56,
+    92
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "asa_branca/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "asa_branca/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "asa_branca/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "calango": {
+   "frame": [
+    120,
+    120
+   ],
+   "anchor": [
+    60,
+    98
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "calango/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "calango/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "calango/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "escorpiao_vidro": {
+   "frame": [
+    128,
+    128
+   ],
+   "anchor": [
+    64,
+    106
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "escorpiao_vidro/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "escorpiao_vidro/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "escorpiao_vidro/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "mula": {
+   "frame": [
+    200,
+    200
+   ],
+   "anchor": [
+    100,
+    147
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "mula/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "mula/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "mula/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "mula/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "guardiao_mandacaru": {
+   "frame": [
+    164,
+    164
+   ],
+   "anchor": [
+    82,
+    123
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "guardiao_mandacaru/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "guardiao_mandacaru/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "guardiao_mandacaru/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "guardiao_mandacaru/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "carcara_cinzas": {
+   "frame": [
+    168,
+    168
+   ],
+   "anchor": [
+    84,
+    127
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "carcara_cinzas/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "carcara_cinzas/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "carcara_cinzas/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
+  },
+  "bode_colossal": {
+   "frame": [
+    168,
+    168
+   ],
+   "anchor": [
+    84,
+    137
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "bode_colossal/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "bode_colossal/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "bode_colossal/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "attack": {
+     "sheet": "bode_colossal/attack.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": false
+    }
+   }
+  },
+  "tatu_peba": {
+   "frame": [
+    188,
+    188
+   ],
+   "anchor": [
+    94,
+    135
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "tatu_peba/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "tatu_peba/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "tatu_peba/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    },
+    "roll": {
+     "sheet": "tatu_peba/roll.png",
+     "dirs": [
+      "south",
+      "east",
+      "north",
+      "west"
+     ],
+     "frames": 8,
+     "fps": 16,
+     "loop": true
+    }
+   }
+  },
+  "besouro_quartzo": {
+   "frame": [
+    116,
+    116
+   ],
+   "anchor": [
+    58,
+    96
+   ],
+   "anims": {
+    "idle": {
+     "sheet": "besouro_quartzo/idle.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 1,
+     "fps": 1,
+     "loop": true
+    },
+    "walk": {
+     "sheet": "besouro_quartzo/walk.png",
+     "dirs": [
+      "south",
+      "south-east",
+      "east",
+      "north-east",
+      "north",
+      "north-west",
+      "west",
+      "south-west"
+     ],
+     "frames": 16,
+     "fps": 24,
+     "loop": true
+    },
+    "death": {
+     "sheet": "besouro_quartzo/death.png",
+     "dirs": [
+      "south"
+     ],
+     "frames": 8,
+     "fps": 13,
+     "loop": false
+    }
+   }
   }
  },
  "images": {
@@ -4984,6 +5562,100 @@
    "anchor": [
     64,
     97
+   ]
+  },
+  "ground_caatinga_primavera": {
+   "file": "img/ground_caatinga_primavera.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_caatinga_verao": {
+   "file": "img/ground_caatinga_verao.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_caatinga_outono": {
+   "file": "img/ground_caatinga_outono.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "ground_caatinga_inverno": {
+   "file": "img/ground_caatinga_inverno.png",
+   "w": 32,
+   "h": 32,
+   "frames": 16
+  },
+  "prop_mandacaru": {
+   "file": "img/prop_mandacaru.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    240
+   ]
+  },
+  "prop_juazeiro": {
+   "file": "img/prop_juazeiro.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    235
+   ]
+  },
+  "prop_arvore_seca": {
+   "file": "img/prop_arvore_seca.png",
+   "w": 256,
+   "h": 256,
+   "frames": 1,
+   "anchor": [
+    128,
+    240
+   ]
+  },
+  "prop_xique_xique": {
+   "file": "img/prop_xique_xique.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    72
+   ]
+  },
+  "prop_macambira": {
+   "file": "img/prop_macambira.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    77
+   ]
+  },
+  "prop_pedra_lajedo": {
+   "file": "img/prop_pedra_lajedo.png",
+   "w": 128,
+   "h": 128,
+   "frames": 1,
+   "anchor": [
+    64,
+    113
+   ]
+  },
+  "prop_cranio_boi": {
+   "file": "img/prop_cranio_boi.png",
+   "w": 100,
+   "h": 100,
+   "frames": 1,
+   "anchor": [
+    50,
+    81
    ]
   }
  }
